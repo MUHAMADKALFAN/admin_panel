@@ -1,0 +1,28 @@
+import 'package:flutter/material.dart';
+import 'routes/routes.dart';
+
+class MyApp extends StatelessWidget {
+  final String startRoute;
+
+  const MyApp({
+    super.key,
+    required this.startRoute,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'Admin Panel',
+      debugShowCheckedModeBanner: false,
+
+      initialRoute: startRoute,
+
+      routes: appRoutes,
+
+      theme: ThemeData(
+        primarySwatch: Colors.blue,
+        scaffoldBackgroundColor: Colors.white,
+      ),
+    );
+  }
+}
